@@ -1,0 +1,101 @@
+Project_ID,Region,Project_Type,Material_Type,Budget,Historical_Demand,Season,Predicted_Demand
+1,East,Substation,Copper,19.35,244,12,289
+2,South,Substation,Transformer,36.87,206,10,222
+3,West,Overhead Line,Transformer,8.64,61,8,57
+4,West,Substation,Transformer,3.85,369,8,427
+5,East,Underground Cable,Transformer,30.45,92,5,102
+6,South,Underground Cable,Transformer,2.01,357,4,425
+7,South,Underground Cable,Steel,41.79,216,11,208
+8,West,Substation,Steel,9.91,83,7,79
+9,North,Underground Cable,Steel,15.91,343,10,362
+10,South,Substation,Copper,22.17,426,9,420
+11,South,Overhead Line,Transformer,30.98,425,11,400
+12,East,Overhead Line,Steel,15.32,485,9,489
+13,East,Underground Cable,Steel,23.35,109,11,123
+14,West,Substation,Steel,10.78,461,11,486
+15,North,Underground Cable,Steel,30.03,85,7,77
+16,South,Underground Cable,Steel,30.77,203,2,193
+17,South,Overhead Line,Transformer,4.19,360,5,426
+18,North,Underground Cable,Steel,48.32,356,11,406
+19,East,Overhead Line,Transformer,15.93,135,10,125
+20,West,Underground Cable,Steel,34.53,52,9,53
+21,North,Overhead Line,Transformer,6.98,481,3,504
+22,West,Underground Cable,Transformer,2.69,135,12,158
+23,South,Overhead Line,Copper,13.68,444,7,487
+24,East,Underground Cable,Transformer,16.27,233,1,246
+25,West,Overhead Line,Copper,27.79,258,7,246
+26,East,Underground Cable,Transformer,48.51,65,10,73
+27,South,Underground Cable,Transformer,47.04,394,5,460
+28,West,Underground Cable,Copper,30.3,445,1,523
+29,East,Underground Cable,Transformer,5.34,186,10,178
+30,West,Underground Cable,Steel,3.22,193,1,192
+31,South,Overhead Line,Copper,20.05,122,7,119
+32,South,Underground Cable,Steel,41.61,289,11,291
+33,North,Underground Cable,Copper,14.77,73,1,77
+34,East,Overhead Line,Copper,7.91,428,12,488
+35,West,Underground Cable,Copper,4.65,489,2,584
+36,West,Substation,Copper,38.84,256,12,245
+37,South,Overhead Line,Copper,1.27,167,10,191
+38,West,Overhead Line,Transformer,35.64,146,8,163
+39,West,Overhead Line,Steel,38.79,266,2,245
+40,East,Underground Cable,Steel,18.56,368,9,343
+41,East,Underground Cable,Copper,43.29,341,3,370
+42,North,Underground Cable,Steel,17.21,141,9,129
+43,East,Substation,Transformer,16.24,409,10,407
+44,North,Substation,Copper,36.75,85,1,92
+45,East,Substation,Copper,44.47,299,6,311
+46,West,Underground Cable,Steel,6.86,222,10,247
+47,North,Overhead Line,Transformer,38.28,68,2,72
+48,East,Overhead Line,Steel,38.78,206,7,215
+49,North,Overhead Line,Steel,26.61,67,4,68
+50,East,Overhead Line,Transformer,2.25,233,2,217
+51,West,Substation,Copper,2.54,479,9,522
+52,South,Overhead Line,Steel,16.4,125,4,131
+53,West,Underground Cable,Copper,45.47,164,8,159
+54,South,Underground Cable,Copper,21.11,64,5,72
+55,North,Substation,Transformer,12.21,493,12,455
+56,East,Substation,Transformer,15.2,173,11,164
+57,South,Underground Cable,Copper,46.56,160,5,182
+58,North,Underground Cable,Transformer,32.04,114,1,132
+59,West,Underground Cable,Steel,40.38,312,6,298
+60,West,Underground Cable,Copper,44.74,154,7,163
+61,North,Underground Cable,Steel,40.56,106,1,123
+62,South,Substation,Transformer,16.58,455,3,424
+63,West,Substation,Copper,12.17,365,12,375
+64,West,Overhead Line,Copper,41.08,335,8,388
+65,West,Underground Cable,Steel,1.34,254,9,267
+66,North,Substation,Steel,21.45,393,12,379
+67,North,Substation,Steel,6.87,367,7,367
+68,West,Substation,Steel,47.2,402,11,400
+69,South,Overhead Line,Copper,26.42,391,7,434
+70,East,Overhead Line,Transformer,18.82,168,5,200
+71,West,Substation,Transformer,48.16,313,11,305
+72,North,Substation,Steel,25.37,432,11,427
+73,South,Underground Cable,Steel,14.96,331,2,301
+74,South,Underground Cable,Steel,30.87,54,3,56
+75,West,Underground Cable,Transformer,3.52,442,9,434
+76,South,Overhead Line,Copper,45.51,488,4,474
+77,East,Underground Cable,Transformer,8.1,108,12,113
+78,North,Substation,Steel,49.3,168,4,163
+79,West,Underground Cable,Steel,33.93,328,3,370
+80,North,Overhead Line,Steel,12.64,395,1,441
+81,East,Overhead Line,Copper,19.02,332,10,361
+82,East,Substation,Copper,32.04,53,5,56
+83,North,Substation,Transformer,5.42,446,10,513
+84,East,Overhead Line,Steel,16.72,268,6,256
+85,East,Substation,Copper,3.0,457,12,492
+86,South,Substation,Steel,34.2,134,6,121
+87,North,Underground Cable,Transformer,26.09,455,1,440
+88,West,Substation,Copper,32.61,340,7,323
+89,East,Substation,Copper,34.86,446,6,453
+90,South,Underground Cable,Transformer,46.9,354,6,333
+91,West,Underground Cable,Transformer,17.71,423,11,395
+92,East,Substation,Steel,46.31,71,9,82
+93,South,Underground Cable,Copper,13.64,494,12,542
+94,East,Substation,Transformer,41.04,363,2,387
+95,East,Underground Cable,Steel,26.95,415,4,403
+96,South,Overhead Line,Copper,5.56,219,2,256
+97,West,Substation,Steel,45.12,421,7,458
+98,South,Overhead Line,Transformer,17.61,221,4,222
+99,South,Underground Cable,Transformer,36.57,68,6,79
+100,East,Substation,Copper,44.47,101,8,114
